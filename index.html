@@ -27,7 +27,6 @@
 <style>
 :root{color-scheme:light dark;--wp-low:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozv/wAARCAA0ABgDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAIEAwUB/8QAIxAAAgMAAQMEAwAAAAAAAAAAAQIAAxEEEiExEyJBkVHB0f/EABcBAQEBAQAAAAAAAAAAAAAAAAEAAgT/xAAYEQEBAQEBAAAAAAAAAAAAAAAAAREhAv/aAAwDAQACEQMRAD8A79iqpzMyZMQY76W7/MQicFdcejxCMqHpLAdhmmEk9MUqSZsayqBznS3iL2/kQ3pv9Kg1qoJsBDEj6hKOBxUsR3ce4KXrH5zz+oTWcGobupFUEds3ZkGzCT22dfncaqriKiUKbW33Hwq+dnCs0tnxD1MM6sqttt5FYrJwE4AfuEkSxkcFTmfIhCVYt5ymm7o63cPTp6zuSFnZzrHv4+oQlTDrWpqZzurmQhCZL//Z)}
 /* Portfolio template: iPhone-style, warm cream, leaf light photo wallpaper, glass icons. See README.md to make it yours. */
-/* critique: one idea, the phone is the portfolio; proof first on the home screen; experience one tap from everywhere */
 @font-face{font-family:"Pinyon Script";src:url(fonts/pinyon-script-latin-400-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Inter;src:url(fonts/inter-latin-400-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Inter;src:url(fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
@@ -137,7 +136,6 @@ h1,h2,h3,h4,h5{overflow-wrap:break-word;min-width:0}
 .nbr a{font:400 17px var(--sys);color:var(--crimson);text-decoration:none;padding:8px 6px}
 .lt{font:700 34px/1.15 var(--sys);letter-spacing:-.01em;margin:4px 16px 12px}
 .pad{padding:4px 16px 32px}
-.sec{font:400 13px var(--sys);color:var(--ink-2);margin:22px 16px 6px}
 .label{font:600 13px var(--sys);color:var(--ink-2);margin:0 0 6px}
 .tag{display:inline-block;font:600 13px var(--sys);color:var(--crimson);background:var(--tint);border-radius:8px;padding:3px 10px;margin:0 0 12px}
 .src{font-size:13px;color:var(--ink-2);margin:14px 4px 0;line-height:1.4}
@@ -162,15 +160,11 @@ h1,h2,h3,h4,h5{overflow-wrap:break-word;min-width:0}
 .grid .v svg{width:10px;height:10px;fill:var(--ink-2)}
 .grid .b{position:absolute;right:5px;top:5px;font:600 10.5px var(--sys);background:rgba(255,255,255,.92);color:var(--crimson);padding:1px 6px;border-radius:5px}
 .cap2{padding:12px 16px 28px;font-size:13px;color:var(--ink-2);margin:0}
-.detail img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--white)}
-.detail.reel img{aspect-ratio:9/14}
-.detail h3{font:700 22px/1.25 var(--sys);margin:14px 4px 12px}
 .facts{list-style:none;margin:0 0 18px;padding:0 0 0 16px;background:var(--white);border-radius:12px}
 .facts li{display:flex;justify-content:space-between;gap:12px;padding:11px 16px 11px 0;font-size:16px;box-shadow:inset 0 -.5px 0 var(--sep)}
 .facts li:last-child{box-shadow:none}
 .facts li span:first-child{color:var(--ink)}
 .facts li span:last-child{color:var(--ink-2);text-align:right}
-.detail .btn{width:100%}
 
 /* case study */
 .cs h3{font:700 22px/1.25 var(--sys);margin:0 0 8px}
@@ -360,7 +354,6 @@ legend{font:600 17px var(--sys);margin:14px 0 10px;padding:0}
   background:linear-gradient(150deg,rgba(255,255,255,.95),rgba(255,255,255,.18) 30%,rgba(255,255,255,0) 55%,rgba(255,255,255,.12) 78%,rgba(255,255,255,.55));
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
 .ico.glassy::after{content:"";position:absolute;left:8%;right:8%;top:5%;height:38%;border-radius:40% 40% 50% 50%/60% 60% 40% 40%;background:linear-gradient(180deg,rgba(255,255,255,.34),rgba(255,255,255,0));pointer-events:none}
-.refract .ico.glassy,.refract .dock,.refract .search{-webkit-backdrop-filter:url(#lens) blur(10px) saturate(1.5);backdrop-filter:url(#lens) blur(10px) saturate(1.5)}
 @media (max-width:899px){
   .ghost{position:fixed}.ghost-in{padding-top:0}
   .sheet-wrap{position:fixed}
@@ -514,7 +507,7 @@ legend{font:600 17px var(--sys);margin:14px 0 10px;padding:0}
   .screen:not(.home-on)::before{content:"";position:absolute;top:0;left:0;right:0;height:52px;z-index:7;pointer-events:none;background:var(--navglass);-webkit-backdrop-filter:blur(20px) saturate(1.8);backdrop-filter:blur(20px) saturate(1.8)}
 }
 
-/* quality pass, Dec 27: iOS home screen proportions (standard icons with labels, measured on a real iPhone at 3x) */
+/* iOS home screen proportions: standard icons with labels */
 .home{container-type:inline-size}
 .home .grid4{row-gap:3cqi;column-gap:5.2%}
 .home .w2x{margin-bottom:2cqi;border-radius:6.2cqi}
@@ -627,7 +620,6 @@ legend{font:600 17px var(--sys);margin:14px 0 10px;padding:0}
  :root .app{color:var(--lbl);text-shadow:var(--lblsh)}
 }
 
-/* refine, 31 Dec */
 :root .home .date .ev.cal{display:flex;flex-direction:column;gap:2px;padding-left:9px;position:relative;opacity:1}
 :root .home .date .ev.cal::before{content:"";position:absolute;left:0;top:2px;bottom:2px;width:3.5px;border-radius:2px;background:var(--crimson)}
 :root .home .date .ev.cal b{font:600 14px/1.25 var(--sys)}
@@ -663,7 +655,6 @@ legend{font:600 17px var(--sys);margin:14px 0 10px;padding:0}
 </head>
 <body>
 <a class="skip" href="#campaigns">Explore my work</a>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lens" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feImage href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='r'%3E%3Cstop offset='0' stop-color='%23f00'/%3E%3Cstop offset='1' stop-color='%23000'/%3E%3C/linearGradient%3E%3ClinearGradient id='g' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%230f0'/%3E%3Cstop offset='1' stop-color='%23000'/%3E%3C/linearGradient%3E%3CradialGradient id='m'%3E%3Cstop offset='.55' stop-color='%23fff'/%3E%3Cstop offset='1' stop-color='%23000'/%3E%3C/radialGradient%3E%3Cmask id='k'%3E%3Crect width='100' height='100' fill='url(%23m)'/%3E%3C/mask%3E%3C/defs%3E%3Crect width='100' height='100' fill='rgb(128,128,0)'/%3E%3Cg style='mix-blend-mode:screen'%3E%3Crect width='100' height='100' fill='url(%23r)'/%3E%3Crect width='100' height='100' fill='url(%23g)'/%3E%3C/g%3E%3Crect width='100' height='100' fill='rgb(128,128,0)' mask='url(%23k)'/%3E%3C/svg%3E" x="0" y="0" width="100%" height="100%" preserveAspectRatio="none" result="map"/><feDisplacementMap in="SourceGraphic" in2="map" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 <div class="stage">
   <aside class="side" aria-label="About this portfolio">
     <h1>Your Name</h1>
@@ -738,9 +729,6 @@ function bar(title, back='#home', backLabel='Home', inline=false){
 const EXT = {linkedin:'https://www.linkedin.com/in/your-profile/', github:'https://github.com/your-username'};
 const LENS = '<span class="lens" aria-hidden="true"></span><span class="lens2" aria-hidden="true"></span><span class="shade" aria-hidden="true"></span>';
 const app = (k, label, attrs='') => `<a class="app" data-app="${k}" href="${EXT[k]||'#'+k}" ${EXT[k]?'target="_blank" rel="noopener"':''} ${attrs}><span class="ico glassy">${LENS}${ICON[k]}</span><span class="lbl">${label}</span></a>`;
-const PIN = '<svg viewBox="0 0 12 12"><path d="M6 .5a4 4 0 0 0-4 4c0 3 4 7 4 7s4-4 4-7a4 4 0 0 0-4-4zm0 5.6A1.6 1.6 0 1 1 6 2.9a1.6 1.6 0 0 1 0 3.2z"/></svg>';
-const UP = '<svg viewBox="0 0 14 14"><path d="M1 11l4-4 3 2.5L13 3v3.5h1V1H8.5v1H12L8 6.5 5 4 0 9z"/></svg>';
-const IGG = '<svg viewBox="0 0 14 14"><rect x="1" y="1" width="5.4" height="5.4" rx="1.2"/><rect x="7.6" y="1" width="5.4" height="5.4" rx="1.2"/><rect x="1" y="7.6" width="5.4" height="5.4" rx="1.2"/><rect x="7.6" y="7.6" width="5.4" height="5.4" rx="1.2"/></svg>';
 function home(){
   const d = new Date();
   const wd = d.toLocaleDateString('en-GB',{weekday:'long'}), dn = d.getDate();
@@ -792,15 +780,6 @@ function reels(){
   return bar('Reels')+`<div class="prof"><img class="av" src="work/portrait-square.jpg" alt="" aria-hidden="true"><div><h3>My reels for Brand name</h3><div class="stats"><div><b>00</b><span>monthly reels</span></div><div><b>00,000</b><span>top reel</span></div></div></div></div>
   <nav class="tabs" aria-label="Posts or reels"><a href="#posts">Posts</a><a href="#reels" aria-current="page">Reels</a></nav>
   <div>${grid(REELS,'reel')}</div><p class="cap2">In order of views, from Instagram Insights to DD Mon YYYY.</p>`;
-}
-function detail(kind, i){
-  const list = kind==='reel'?REELS:POSTS, p = list[i]; if(!p) return posts();
-  const back = kind==='reel'?'#reels':'#posts';
-  const rows = [['Views',p.v]].concat(p.s).concat([['Posted',p.d]]);
-  return bar(kind==='reel'?'Reel':'Post', back, kind==='reel'?'Reels':'Posts', true)+`<div class="detail ${kind}"><img src="work/${p.img}.jpg" alt="${esc(p.t)}"><div class="pad"><h3>${esc(p.t)}</h3>
-  <ul class="facts">${rows.map(r=>`<li><span>${r[0]}</span><span>${esc(r[1])}</span></li>`).join('')}</ul>
-  <a class="btn fill" href="${IG}${kind==='reel'?'reel':'p'}/${p.code}/" target="_blank" rel="noopener">${kind==='reel'?'Watch':'Open'} on Instagram</a>
-  <p class="src">Numbers from Instagram Insights to DD Mon YYYY.</p></div></div>`;
 }
 function cs(){
   const F = [
@@ -1499,7 +1478,6 @@ function bindProto(){
 }
 window.addEventListener('hashchange', ()=>{ if(location.hash!=='#proto') pstate.step = 1; route(); });
 
-if (navigator.userAgent.includes('Chrome') && !/Edg|OPR/.test(navigator.userAgent) && CSS.supports('backdrop-filter','url(#lens)')) document.documentElement.classList.add('refract');
 function tick(){ const t=new Date().toLocaleTimeString([], {hour:'numeric', minute:'2-digit'}).replace(/\s?[AaPp]\.?[Mm]\.?$/,''); document.getElementById('clock').textContent=t; }
 tick(); setInterval(tick, 20000);
 route();

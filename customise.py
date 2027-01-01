@@ -2,7 +2,7 @@
 """Change the portfolio's accent colour and wallpaper.
 
 Examples:
-  python3 customise.py --accent "#2F5D8A"
+  python3 customise.py --accent "#2F5D8A"      (on Windows: py customise.py ...)
   python3 customise.py --wallpaper my-photo.jpg
   python3 customise.py --accent "#2F5D8A" --wallpaper my-photo.jpg --wallpaper-dark my-photo-night.jpg
 
